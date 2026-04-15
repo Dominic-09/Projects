@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Luxury Beauty & Cosmetics</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA</a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Collection</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Define Your Signature Look</h1>
+            <p>Discover our curated collection of premium cosmetics designed to elevate your natural beauty with flawless, lasting results.</p>
+            <a href="#products" class="cta-button">Shop The Collection</a>
+        </div>
+    </section>
+
+    <main id="products" class="products-section">
+        <div class="section-header">
+            <h2>The Collection</h2>
+            <p>Explore high-end artistry and exceptional formulas.</p>
+        </div>
+
+        <div class="controls-container">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search products...">
+            </div>
+            <div class="filter-box">
+                <select id="type-filter">
+                    <option value="all">All Categories</option>
+                    <option value="lipstick">Lipstick</option>
+                    <option value="foundation">Foundation</option>
+                    <option value="eyeliner">Eyeliner</option>
+                    <option value="mascara">Mascara</option>
+                    <option value="blush">Blush</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="status-container" class="status-container">
+            </div>
+
+        <div id="products-grid" class="products-grid">
+            </div>
+    </main>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <div class="modal-body" id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>AURA</h3>
+                <p>Elevating beauty through science and art.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">Pinterest</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Beauty. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
